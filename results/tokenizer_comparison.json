@@ -1,0 +1,12 @@
+{
+  "source": "Original Colab output (rounded)",
+  "sample": "first 500 shuffled cleaned training examples",
+  "Qwen/Qwen2.5-0.5B-Instruct": {
+    "average_tokens_per_sentence": 99.64,
+    "tokens_per_word": 4.47
+  },
+  "HuggingFaceTB/SmolLM2-360M-Instruct": {
+    "average_tokens_per_sentence": 118.39,
+    "tokens_per_word": 5.32
+  }
+}

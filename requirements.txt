@@ -1,0 +1,10 @@
+# Suggested compatible environment. Original Colab run installed unpinned packages.
+# Use a CUDA-enabled PyTorch distribution for GPU training/inference.
+torch
+transformers>=5,<6
+peft
+datasets
+accelerate
+huggingface_hub
+numpy
+tqdm

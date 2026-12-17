@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+work/
+*.safetensors
+*.bin
+*.pt
+checkpoint-*/
+test_reference*.jsonl

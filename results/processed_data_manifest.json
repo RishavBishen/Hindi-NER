@@ -1,0 +1,32 @@
+{
+  "train_2500.jsonl": {
+    "rows": 2500,
+    "rows_without_entities": 218,
+    "entity_occurrences": {
+      "PER": 1908,
+      "LOC": 1824,
+      "ORG": 1736
+    },
+    "sha256": "295a998e710ca0b6cb77dcc5d68967d4281616a5d100b289c424e938e873d01d"
+  },
+  "train_5000.jsonl": {
+    "rows": 5000,
+    "rows_without_entities": 466,
+    "entity_occurrences": {
+      "PER": 3945,
+      "LOC": 3658,
+      "ORG": 3451
+    },
+    "sha256": "21d158fae421e0f203e7de6ce5d2ff058310ee738ffb175b2a4c4454a3c00bd7"
+  },
+  "validation_500.jsonl": {
+    "rows": 500,
+    "rows_without_entities": 43,
+    "entity_occurrences": {
+      "LOC": 354,
+      "ORG": 349,
+      "PER": 377
+    },
+    "sha256": "977ef002b08229dde10530215de3e3ddf0a27d176091ae065a1cbfb34bf2eb4c"
+  }
+}

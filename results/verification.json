@@ -1,0 +1,32 @@
+{
+  "verification_type": "CPU re-scoring of saved predictions against the privately exported Colab test reference",
+  "test_rows": 867,
+  "reference_sha256": "b8c0fa0248d8f467853429e0176b280a06e3bc71f29680cca137eafabd354347",
+  "reference_distributed": false,
+  "fresh_source_archive_downloaded_for_verification": false,
+  "fresh_model_inference_run": false,
+  "all_reported_precision_recall_f1_metrics_match": true,
+  "invalid_json_counts": {
+    "baseline": 189,
+    "ablation": 10,
+    "fine_tuned": 11
+  },
+  "overall_f1_percent": {
+    "baseline": 8.15,
+    "ablation": 46.09,
+    "fine_tuned": 52.44
+  },
+  "paired_bootstrap_intervals_match": true,
+  "incorrect_fine_tuned_rows": 649,
+  "sampled_errors_match": 30,
+  "submission_rows": 867,
+  "submission_predictions_match_parsed_raw_outputs": true,
+  "exact_normalized_overlap": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "ablation_is_nested_subset": true,
+  "scorer_unit_tests_passed": 3,
+  "scope": "Exact-text overlap checking is not a near-duplicate search; re-scoring does not establish exact reproduction of model generations or training."
+}

@@ -1,0 +1,1613 @@
+[
+    {
+        "id": 182,
+        "sentence": "क्रिप्टन के मुख्य गिर रहा है .",
+        "gold_entities": [],
+        "predicted_entities": [
+            {
+                "text": "क्रिप्टन",
+                "type": "PER"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [],
+        "extra_entities": [
+            {
+                "text": "क्रिप्टन",
+                "type": "PER"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"क्रिप्टन\", \"type\": \"PER\"}]}"
+    },
+    {
+        "id": 41,
+        "sentence": "वेबिनार के दौरान 12 भारतीय रक्षा कंपनियों - अशोक लीलैंड , बीईएमएल , भारत इलेक्ट्रोनिक्स लिमिटेड , हिन्दुस्तान एयरोनोटिक्स लिमिटेड , एल एंड टी डिफेंस , महिन्द्रा डिफेंस सिस्टम लिमिटेड , एमकेयू लिमिटेड , ओएफबी , एसएसएस स्प्रिंग्स , टॉक प्रो रेडियोज़ , टाटा एडवांस सिस्टम लिमिटेड और यमन टेक्नोलॉजिज़ प्राइवेट लिमिटेड द्वारा तैयार उत्पादों को बृहद मंचों पर दर्शाया गया , जिन्हें भारत की ओर से उपलब्ध कराया जा सकता है",
+        "gold_entities": [
+            {
+                "text": "भारतीय रक्षा कंपनियों",
+                "type": "ORG"
+            },
+            {
+                "text": "अशोक लीलैंड",
+                "type": "ORG"
+            },
+            {
+                "text": "बीईएमएल",
+                "type": "ORG"
+            },
+            {
+                "text": "भारत इलेक्ट्रोनिक्स लिमिटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "हिन्दुस्तान एयरोनोटिक्स लिमिटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "एल एंड टी डिफेंस",
+                "type": "ORG"
+            },
+            {
+                "text": "महिन्द्रा डिफेंस सिस्टम लिमिटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "एमकेयू लिमिटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "ओएफबी",
+                "type": "ORG"
+            },
+            {
+                "text": "एसएसएस स्प्रिंग्स",
+                "type": "ORG"
+            },
+            {
+                "text": "टॉक प्रो रेडियोज़",
+                "type": "ORG"
+            },
+            {
+                "text": "टाटा एडवांस सिस्टम लिमिटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "यमन टेक्नोलॉजिज़ प्राइवेट लिमिटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "भारत",
+                "type": "LOC"
+            }
+        ],
+        "predicted_entities": [],
+        "valid_json": false,
+        "missing_entities": [
+            {
+                "text": "भारतीय रक्षा कंपनियों",
+                "type": "ORG"
+            },
+            {
+                "text": "अशोक लीलैंड",
+                "type": "ORG"
+            },
+            {
+                "text": "बीईएमएल",
+                "type": "ORG"
+            },
+            {
+                "text": "भारत इलेक्ट्रोनिक्स लिमिटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "हिन्दुस्तान एयरोनोटिक्स लिमिटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "एल एंड टी डिफेंस",
+                "type": "ORG"
+            },
+            {
+                "text": "महिन्द्रा डिफेंस सिस्टम लिमिटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "एमकेयू लिमिटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "ओएफबी",
+                "type": "ORG"
+            },
+            {
+                "text": "एसएसएस स्प्रिंग्स",
+                "type": "ORG"
+            },
+            {
+                "text": "टॉक प्रो रेडियोज़",
+                "type": "ORG"
+            },
+            {
+                "text": "टाटा एडवांस सिस्टम लिमिटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "यमन टेक्नोलॉजिज़ प्राइवेट लिमिटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "भारत",
+                "type": "LOC"
+            }
+        ],
+        "extra_entities": [],
+        "raw_prediction": "{\"entities\": [{\"text\": \"अशोक लीलैंड\", \"type\": \"ORG\"}, {\"text\": \"बीईएमएल\", \"type\": \"ORG\"}, {\"text\": \"भारत इलेक्ट्रोनिक्स लिमिटेड\", \"type\": \"ORG\"}, {\"text\": \"हिन्दुस्तान एयरोनोटिक्स लिमिटेड\", \"type\": \"ORG\"}, {\"text\": \"एल एंड टी डिफेंस\", \"type\": \"ORG\"}, {\"text\": \"महिन्द्रा डिफेंस सिस्टम लिमिटेड\", \"type\": \"ORG\"}, {\"text\": \"एमकेयू लिमिटेड\", \"type\": \"ORG\"}, {\"text\": \"ओएफबी\", \"type\": \"ORG\"}, {\"text\": \"एसएसएस स्प्रिंग्स\", \"type\": \""
+    },
+    {
+        "id": 435,
+        "sentence": "मणिकर्णिकाः द क्वीन ऑफ झांसी",
+        "gold_entities": [],
+        "predicted_entities": [
+            {
+                "text": "द क्वीन ऑफ झांसी",
+                "type": "ORG"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [],
+        "extra_entities": [
+            {
+                "text": "द क्वीन ऑफ झांसी",
+                "type": "ORG"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"द क्वीन ऑफ झांसी\", \"type\": \"ORG\"}]}"
+    },
+    {
+        "id": 385,
+        "sentence": "2013 में ऑस्ट्रेलिया के खिलाफ एक घरेलू टेस्ट श्रृंखला में , उन्होंने 29 विकेट लिए , चार मैचों की टेस्ट श्रृंखला में किसी भी भारतीय गेंदबाज द्वारा सबसे अधिक ।",
+        "gold_entities": [
+            {
+                "text": "ऑस्ट्रेलिया",
+                "type": "LOC"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "ऑस्ट्रेलिया",
+                "type": "LOC"
+            },
+            {
+                "text": "भारतीय गेंदबाज",
+                "type": "ORG"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [],
+        "extra_entities": [
+            {
+                "text": "भारतीय गेंदबाज",
+                "type": "ORG"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"ऑस्ट्रेलिया\", \"type\": \"LOC\"}, {\"text\": \"भारतीय गेंदबाज\", \"type\": \"ORG\"}]}"
+    },
+    {
+        "id": 353,
+        "sentence": "30 महीने के भीतर पहली मानव रहित उड़ान के साथ ही कुल कार्यक्रम के 2022 से पहले पूरा होने की उम्मीद है ।",
+        "gold_entities": [],
+        "predicted_entities": [
+            {
+                "text": "उड़ान",
+                "type": "ORG"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [],
+        "extra_entities": [
+            {
+                "text": "उड़ान",
+                "type": "ORG"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"उड़ान\", \"type\": \"ORG\"}]}"
+    },
+    {
+        "id": 226,
+        "sentence": "पर्थ स्कॉर्चर्स टीम : मिचेल मार्श ( कप्तान ) , जेसन रॉय , कैमरून बैनक्रॉफ्ट , एश्टन एगर , लियाम लिविंगस्टोन , कैमरून ग्रीन , आरोन हार्डी , जोश इंग्लिस , फवाद अहमद , कैमरन गैनन , जेसन बेहरेनडोर्फ , मैट केली , जोएल पेरिस , कर्टिस पैटरसन , एंड्रयू टाई , सैम व्हिटमैन , झाए रिचर्डसन , एश्टन टर्नर ।",
+        "gold_entities": [
+            {
+                "text": "पर्थ स्कॉर्चर्स",
+                "type": "ORG"
+            },
+            {
+                "text": "मिचेल मार्श",
+                "type": "PER"
+            },
+            {
+                "text": "जेसन रॉय",
+                "type": "PER"
+            },
+            {
+                "text": "कैमरून बैनक्रॉफ्ट",
+                "type": "PER"
+            },
+            {
+                "text": "एश्टन एगर",
+                "type": "PER"
+            },
+            {
+                "text": "लियाम लिविंगस्टोन",
+                "type": "PER"
+            },
+            {
+                "text": "कैमरून ग्रीन",
+                "type": "PER"
+            },
+            {
+                "text": "आरोन हार्डी",
+                "type": "PER"
+            },
+            {
+                "text": "जोश इंग्लिस",
+                "type": "PER"
+            },
+            {
+                "text": "फवाद अहमद",
+                "type": "PER"
+            },
+            {
+                "text": "कैमरन गैनन",
+                "type": "PER"
+            },
+            {
+                "text": "जेसन बेहरेनडोर्फ",
+                "type": "PER"
+            },
+            {
+                "text": "मैट केली",
+                "type": "PER"
+            },
+            {
+                "text": "जोएल पेरिस",
+                "type": "PER"
+            },
+            {
+                "text": "कर्टिस पैटरसन",
+                "type": "PER"
+            },
+            {
+                "text": "एंड्रयू टाई",
+                "type": "PER"
+            },
+            {
+                "text": "सैम व्हिटमैन",
+                "type": "PER"
+            },
+            {
+                "text": "झाए रिचर्डसन",
+                "type": "PER"
+            },
+            {
+                "text": "एश्टन टर्नर",
+                "type": "PER"
+            }
+        ],
+        "predicted_entities": [],
+        "valid_json": false,
+        "missing_entities": [
+            {
+                "text": "पर्थ स्कॉर्चर्स",
+                "type": "ORG"
+            },
+            {
+                "text": "मिचेल मार्श",
+                "type": "PER"
+            },
+            {
+                "text": "जेसन रॉय",
+                "type": "PER"
+            },
+            {
+                "text": "कैमरून बैनक्रॉफ्ट",
+                "type": "PER"
+            },
+            {
+                "text": "एश्टन एगर",
+                "type": "PER"
+            },
+            {
+                "text": "लियाम लिविंगस्टोन",
+                "type": "PER"
+            },
+            {
+                "text": "कैमरून ग्रीन",
+                "type": "PER"
+            },
+            {
+                "text": "आरोन हार्डी",
+                "type": "PER"
+            },
+            {
+                "text": "जोश इंग्लिस",
+                "type": "PER"
+            },
+            {
+                "text": "फवाद अहमद",
+                "type": "PER"
+            },
+            {
+                "text": "कैमरन गैनन",
+                "type": "PER"
+            },
+            {
+                "text": "जेसन बेहरेनडोर्फ",
+                "type": "PER"
+            },
+            {
+                "text": "मैट केली",
+                "type": "PER"
+            },
+            {
+                "text": "जोएल पेरिस",
+                "type": "PER"
+            },
+            {
+                "text": "कर्टिस पैटरसन",
+                "type": "PER"
+            },
+            {
+                "text": "एंड्रयू टाई",
+                "type": "PER"
+            },
+            {
+                "text": "सैम व्हिटमैन",
+                "type": "PER"
+            },
+            {
+                "text": "झाए रिचर्डसन",
+                "type": "PER"
+            },
+            {
+                "text": "एश्टन टर्नर",
+                "type": "PER"
+            }
+        ],
+        "extra_entities": [],
+        "raw_prediction": "{\"entities\": [{\"text\": \"मिचेल मार्श\", \"type\": \"PER\"}, {\"text\": \"जेसन रॉय\", \"type\": \"PER\"}, {\"text\": \"कैमरून बैनक्रॉफ्ट\", \"type\": \"PER\"}, {\"text\": \"एगर\", \"type\": \"PER\"}, {\"text\": \"लियाम लिविंगस्टोन\", \"type\": \"PER\"}, {\"text\": \"कैमरून ग्रीन\", \"type\": \"PER\"}, {\"text\": \"आरोन हार्डी\", \"type\": \"PER\"}, {\"text\": \"जोश इंग्लिस\", \"type\": \"PER\"}, {\"text\": \"फवाद अहमद\", \"type\": \"PER\"}, {\"text\": \"कैमरन गैनन\", \"type\": \"PER\"}, {\"text\": \"जेसन बेहरेनडोर्फ\", \"type\": \"PER\"}, {\"text"
+    },
+    {
+        "id": 163,
+        "sentence": "जहानाबाद विधानसभा सीट पर , राजग के सुदय यादव ने जनता दल - यूनाइटेड के अभिराम शर्मा को 35,036 मतों से हराया ।",
+        "gold_entities": [
+            {
+                "text": "जहानाबाद",
+                "type": "LOC"
+            },
+            {
+                "text": "राजग",
+                "type": "ORG"
+            },
+            {
+                "text": "सुदय यादव",
+                "type": "PER"
+            },
+            {
+                "text": "जनता दल - यूनाइटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "अभिराम शर्मा",
+                "type": "PER"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "जहानाबाद विधानसभा",
+                "type": "ORG"
+            },
+            {
+                "text": "राजग के सुदय यादव",
+                "type": "PER"
+            },
+            {
+                "text": "जनता दल",
+                "type": "ORG"
+            },
+            {
+                "text": "यूनाइटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "शर्मा",
+                "type": "PER"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "जहानाबाद",
+                "type": "LOC"
+            },
+            {
+                "text": "राजग",
+                "type": "ORG"
+            },
+            {
+                "text": "सुदय यादव",
+                "type": "PER"
+            },
+            {
+                "text": "जनता दल - यूनाइटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "अभिराम शर्मा",
+                "type": "PER"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "जहानाबाद विधानसभा",
+                "type": "ORG"
+            },
+            {
+                "text": "राजग के सुदय यादव",
+                "type": "PER"
+            },
+            {
+                "text": "जनता दल",
+                "type": "ORG"
+            },
+            {
+                "text": "यूनाइटेड",
+                "type": "ORG"
+            },
+            {
+                "text": "शर्मा",
+                "type": "PER"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"जहानाबाद विधानसभा\", \"type\": \"ORG\"}, {\"text\": \"राजग के सुदय यादव\", \"type\": \"PER\"}, {\"text\": \"जनता दल\", \"type\": \"ORG\"}, {\"text\": \"यूनाइटेड\", \"type\": \"ORG\"}, {\"text\": \"शर्मा\", \"type\": \"PER\"}]}"
+    },
+    {
+        "id": 754,
+        "sentence": "खगड़िया अस्पताल में भर्ती करवाया गयामानसी जीआरपी थानाध्यक्ष आलोक कुमार सिंह ने बताया कि जख्मी की पहचान सहरसा जिले के नवहट्टा प्रखंड निवासी विन्देश्वरी मुखिया के 30 वर्षीय पुत्र श्रवण कुमार के रूप में हुई है .",
+        "gold_entities": [
+            {
+                "text": "जीआरपी",
+                "type": "ORG"
+            },
+            {
+                "text": "आलोक कुमार सिंह",
+                "type": "PER"
+            },
+            {
+                "text": "सहरसा",
+                "type": "LOC"
+            },
+            {
+                "text": "नवहट्टा",
+                "type": "LOC"
+            },
+            {
+                "text": "विन्देश्वरी मुखिया",
+                "type": "PER"
+            },
+            {
+                "text": "श्रवण कुमार",
+                "type": "PER"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "खगड़िया",
+                "type": "LOC"
+            },
+            {
+                "text": "जीआरपी",
+                "type": "ORG"
+            },
+            {
+                "text": "अस्पताल",
+                "type": "LOC"
+            },
+            {
+                "text": "कुमार सिंह",
+                "type": "PER"
+            },
+            {
+                "text": "विन्देश्वरी मुखिया",
+                "type": "PER"
+            },
+            {
+                "text": "श्रवण कुमार",
+                "type": "PER"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "आलोक कुमार सिंह",
+                "type": "PER"
+            },
+            {
+                "text": "सहरसा",
+                "type": "LOC"
+            },
+            {
+                "text": "नवहट्टा",
+                "type": "LOC"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "खगड़िया",
+                "type": "LOC"
+            },
+            {
+                "text": "अस्पताल",
+                "type": "LOC"
+            },
+            {
+                "text": "कुमार सिंह",
+                "type": "PER"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"खगड़िया\", \"type\": \"LOC\"}, {\"text\": \"जीआरपी\", \"type\": \"ORG\"}, {\"text\": \"अस्पताल\", \"type\": \"LOC\"}, {\"text\": \"कुमार सिंह\", \"type\": \"PER\"}, {\"text\": \"विन्देश्वरी मुखिया\", \"type\": \"PER\"}, {\"text\": \"श्रवण कुमार\", \"type\": \"PER\"}]}"
+    },
+    {
+        "id": 139,
+        "sentence": "कुछ दिनों पहले मेरी मुलाकात अलीगढ़ मुस्लिम यूनिवर्सिटी के ही एक Alumni से हुई थी",
+        "gold_entities": [
+            {
+                "text": "अलीगढ़ मुस्लिम यूनिवर्सिटी",
+                "type": "ORG"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "अलीगढ़",
+                "type": "LOC"
+            },
+            {
+                "text": "यूनिवर्सिटी",
+                "type": "ORG"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "अलीगढ़ मुस्लिम यूनिवर्सिटी",
+                "type": "ORG"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "अलीगढ़",
+                "type": "LOC"
+            },
+            {
+                "text": "यूनिवर्सिटी",
+                "type": "ORG"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"अलीगढ़\", \"type\": \"LOC\"}, {\"text\": \"यूनिवर्सिटी\", \"type\": \"ORG\"}]}"
+    },
+    {
+        "id": 810,
+        "sentence": "इस दौरान फ्लैटों के निर्माण के संबंध में नगर निगम के अधिकारियों से चर्चा हुई ।",
+        "gold_entities": [
+            {
+                "text": "नगर निगम",
+                "type": "ORG"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "नगर निगम",
+                "type": "PER"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "नगर निगम",
+                "type": "ORG"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "नगर निगम",
+                "type": "PER"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"नगर निगम\", \"type\": \"PER\"}]}"
+    },
+    {
+        "id": 608,
+        "sentence": "कुछ अर्सा पहले कपिल शर्मा के कॉमेडी शो पर अमिताभ बच्चन अपनी फिल्म को प्रमोट करने के लिए गेस्ट बन कर आए थे .",
+        "gold_entities": [
+            {
+                "text": "कपिल शर्मा",
+                "type": "PER"
+            },
+            {
+                "text": "अमिताभ बच्चन",
+                "type": "PER"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "कपिल शर्मा",
+                "type": "PER"
+            },
+            {
+                "text": "कॉमेडी शो",
+                "type": "PER"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "अमिताभ बच्चन",
+                "type": "PER"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "कॉमेडी शो",
+                "type": "PER"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"कपिल शर्मा\", \"type\": \"PER\"}, {\"text\": \"कॉमेडी शो\", \"type\": \"PER\"}]}"
+    },
+    {
+        "id": 53,
+        "sentence": "गांधी के साथ उनकी बहन और पूर्वी उत्तर प्रदेश की पार्टी प्रभारी प्रियंका वाड्रा गांधी मौजूद थीं .",
+        "gold_entities": [
+            {
+                "text": "गांधी",
+                "type": "PER"
+            },
+            {
+                "text": "उत्तर प्रदेश",
+                "type": "LOC"
+            },
+            {
+                "text": "प्रियंका वाड्रा गांधी",
+                "type": "PER"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "गांधी",
+                "type": "PER"
+            },
+            {
+                "text": "प्रदेश",
+                "type": "LOC"
+            },
+            {
+                "text": "पार्टी प्रभारी प्रियंका वाड्रा",
+                "type": "PER"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "उत्तर प्रदेश",
+                "type": "LOC"
+            },
+            {
+                "text": "प्रियंका वाड्रा गांधी",
+                "type": "PER"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "प्रदेश",
+                "type": "LOC"
+            },
+            {
+                "text": "पार्टी प्रभारी प्रियंका वाड्रा",
+                "type": "PER"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"गांधी\", \"type\": \"PER\"}, {\"text\": \"प्रदेश\", \"type\": \"LOC\"}, {\"text\": \"पार्टी प्रभारी प्रियंका वाड्रा\", \"type\": \"PER\"}]}"
+    },
+    {
+        "id": 50,
+        "sentence": "मिथकों की कहानियों के अनुसार , ब्रह्मा ने एक विशाल यज्ञ के बाद कुरुक्षेत्र की भूमि से ब्रह्माण्ड का निर्माण किया ।",
+        "gold_entities": [
+            {
+                "text": "ब्रह्मा",
+                "type": "PER"
+            },
+            {
+                "text": "कुरुक्षेत्र",
+                "type": "LOC"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "ब्रह्मा",
+                "type": "PER"
+            },
+            {
+                "text": "कुरुक्षेत्र",
+                "type": "LOC"
+            },
+            {
+                "text": "ब्रह्माण्ड",
+                "type": "LOC"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [],
+        "extra_entities": [
+            {
+                "text": "ब्रह्माण्ड",
+                "type": "LOC"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"ब्रह्मा\", \"type\": \"PER\"}, {\"text\": \"कुरुक्षेत्र\", \"type\": \"LOC\"}, {\"text\": \"ब्रह्माण्ड\", \"type\": \"LOC\"}]}"
+    },
+    {
+        "id": 149,
+        "sentence": "दरअसल , भाजपा की विधान परिषद में संख्या कम है , ऐसे में जेडीएस के समर्थन से भाजपा ने कांग्रेस विधान परिषद के अध्यक्ष को हटाने की योजना तैयार की थी ।",
+        "gold_entities": [
+            {
+                "text": "भाजपा",
+                "type": "ORG"
+            },
+            {
+                "text": "विधान परिषद",
+                "type": "ORG"
+            },
+            {
+                "text": "जेडीएस",
+                "type": "ORG"
+            },
+            {
+                "text": "भाजपा",
+                "type": "ORG"
+            },
+            {
+                "text": "कांग्रेस",
+                "type": "ORG"
+            },
+            {
+                "text": "विधान परिषद",
+                "type": "ORG"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "भाजपा",
+                "type": "ORG"
+            },
+            {
+                "text": "जेडीएस",
+                "type": "ORG"
+            },
+            {
+                "text": "कांग्रेस विधान परिषद",
+                "type": "ORG"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "भाजपा",
+                "type": "ORG"
+            },
+            {
+                "text": "विधान परिषद",
+                "type": "ORG"
+            },
+            {
+                "text": "विधान परिषद",
+                "type": "ORG"
+            },
+            {
+                "text": "कांग्रेस",
+                "type": "ORG"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "कांग्रेस विधान परिषद",
+                "type": "ORG"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"भाजपा\", \"type\": \"ORG\"}, {\"text\": \"जेडीएस\", \"type\": \"ORG\"}, {\"text\": \"कांग्रेस विधान परिषद\", \"type\": \"ORG\"}]}"
+    },
+    {
+        "id": 344,
+        "sentence": "जल प्रदूषण अलेप्पो के नदी में बीओडी अमोनिया के लिए पानी के नमूनों का विश्लेषण करती है , निलंबित ठोस और के रूप में साफ पानी और स्वच्छता की उपलब्धता के लिए खतरा है , और के निचले हिस्से बन गया है हालांकि स्वीकार्य सीमा से अधिक था ।",
+        "gold_entities": [
+            {
+                "text": "अलेप्पो के नदी",
+                "type": "LOC"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "अलेप्पो",
+                "type": "ORG"
+            },
+            {
+                "text": "बीओडी",
+                "type": "ORG"
+            },
+            {
+                "text": "अमोनिया",
+                "type": "ORG"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "अलेप्पो के नदी",
+                "type": "LOC"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "अलेप्पो",
+                "type": "ORG"
+            },
+            {
+                "text": "बीओडी",
+                "type": "ORG"
+            },
+            {
+                "text": "अमोनिया",
+                "type": "ORG"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"अलेप्पो\", \"type\": \"ORG\"}, {\"text\": \"बीओडी\", \"type\": \"ORG\"}, {\"text\": \"अमोनिया\", \"type\": \"ORG\"}]}"
+    },
+    {
+        "id": 372,
+        "sentence": "हम जैसे विस्तार और वृद्धि कर रहे हैं , हम उन्हें पहली प्राथमिकता दे रहे हैं , जिन्होंने जेट एयरवेज के दुर्भाग्यवश बंद होने अपनी नौकरी गंवाई है ।",
+        "gold_entities": [
+            {
+                "text": "जेट एयरवेज",
+                "type": "ORG"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "एयरवेज",
+                "type": "ORG"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "जेट एयरवेज",
+                "type": "ORG"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "एयरवेज",
+                "type": "ORG"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"एयरवेज\", \"type\": \"ORG\"}]}"
+    },
+    {
+        "id": 703,
+        "sentence": "वहाबी विचारधारा के कारण आले ख़लीफ़ा परिवार का आले सऊद परिवार से काफ़ी निकट संबंध है ।",
+        "gold_entities": [
+            {
+                "text": "आले ख़लीफ़ा",
+                "type": "PER"
+            },
+            {
+                "text": "आले सऊद",
+                "type": "PER"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "आले ख़लीफ़ा",
+                "type": "PER"
+            },
+            {
+                "text": "सऊद परिवार",
+                "type": "LOC"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "आले सऊद",
+                "type": "PER"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "सऊद परिवार",
+                "type": "LOC"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"आले ख़लीफ़ा\", \"type\": \"PER\"}, {\"text\": \"सऊद परिवार\", \"type\": \"LOC\"}]}"
+    },
+    {
+        "id": 828,
+        "sentence": "आज के इस आर्टिकल में हम आपको इलायची से जुड़ा एक ऐसा उपाय बताने जा रहे हैं , जिसको शुक्रवार के दिन अगर आप विधि विधान से करें तो मां लक्ष्मी आपको धन - संपत्ति दिलाने के साथ - साथ आपकी हर मनोकामना भी पूरी करेगी .",
+        "gold_entities": [
+            {
+                "text": "मां लक्ष्मी",
+                "type": "PER"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "शुक्रवार",
+                "type": "ORG"
+            },
+            {
+                "text": "लक्ष्मी",
+                "type": "PER"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "मां लक्ष्मी",
+                "type": "PER"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "शुक्रवार",
+                "type": "ORG"
+            },
+            {
+                "text": "लक्ष्मी",
+                "type": "PER"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"शुक्रवार\", \"type\": \"ORG\"}, {\"text\": \"लक्ष्मी\", \"type\": \"PER\"}]}"
+    },
+    {
+        "id": 47,
+        "sentence": "उन्होंने बताया कि मोदी अपने दौरे के दौरान जम्मू में एम्स , आईआईएम , आईआईटी , जम्मू - अखनूर रोड , शाहपुरकंडी रोड , सुंदरबनी कॉलेज और आईआईएमसी की नींव रखेंगे ।",
+        "gold_entities": [
+            {
+                "text": "मोदी",
+                "type": "PER"
+            },
+            {
+                "text": "जम्मू",
+                "type": "LOC"
+            },
+            {
+                "text": "एम्स",
+                "type": "ORG"
+            },
+            {
+                "text": "आईआईएम",
+                "type": "ORG"
+            },
+            {
+                "text": "आईआईटी",
+                "type": "ORG"
+            },
+            {
+                "text": "जम्मू",
+                "type": "LOC"
+            },
+            {
+                "text": "अखनूर",
+                "type": "LOC"
+            },
+            {
+                "text": "शाहपुरकंडी",
+                "type": "LOC"
+            },
+            {
+                "text": "सुंदरबनी",
+                "type": "LOC"
+            },
+            {
+                "text": "आईआईएमसी",
+                "type": "ORG"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "जम्मू",
+                "type": "LOC"
+            },
+            {
+                "text": "एम्स",
+                "type": "ORG"
+            },
+            {
+                "text": "आईआईएम",
+                "type": "ORG"
+            },
+            {
+                "text": "आईआईटी",
+                "type": "ORG"
+            },
+            {
+                "text": "जम्मू - अखनूर रोड",
+                "type": "LOC"
+            },
+            {
+                "text": "शाहपुरकंडी रोड",
+                "type": "LOC"
+            },
+            {
+                "text": "सुंदरबनी कॉलेज",
+                "type": "ORG"
+            },
+            {
+                "text": "आईआईएमसी",
+                "type": "ORG"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "मोदी",
+                "type": "PER"
+            },
+            {
+                "text": "जम्मू",
+                "type": "LOC"
+            },
+            {
+                "text": "अखनूर",
+                "type": "LOC"
+            },
+            {
+                "text": "शाहपुरकंडी",
+                "type": "LOC"
+            },
+            {
+                "text": "सुंदरबनी",
+                "type": "LOC"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "जम्मू - अखनूर रोड",
+                "type": "LOC"
+            },
+            {
+                "text": "शाहपुरकंडी रोड",
+                "type": "LOC"
+            },
+            {
+                "text": "सुंदरबनी कॉलेज",
+                "type": "ORG"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"जम्मू\", \"type\": \"LOC\"}, {\"text\": \"एम्स\", \"type\": \"ORG\"}, {\"text\": \"आईआईएम\", \"type\": \"ORG\"}, {\"text\": \"आईआईटी\", \"type\": \"ORG\"}, {\"text\": \"जम्मू - अखनूर रोड\", \"type\": \"LOC\"}, {\"text\": \"शाहपुरकंडी रोड\", \"type\": \"LOC\"}, {\"text\": \"सुंदरबनी कॉलेज\", \"type\": \"ORG\"}, {\"text\": \"आईआईएमसी\", \"type\": \"ORG\"}]}"
+    },
+    {
+        "id": 774,
+        "sentence": "मध्य प्रदेश के नीमच निवासी सामाजिक कार्यकर्ता चंद्रशेखर गौड़ ने सूचना के अधिकार के तहत सांसदों को रियायती दर पर मिलने वाले भोजन के चलते सदन या सरकार पर पड़ने वाले आर्थिक भार की जो जानकारी हासिल की , वह चौंकाने वाली है ।",
+        "gold_entities": [
+            {
+                "text": "मध्य प्रदेश",
+                "type": "LOC"
+            },
+            {
+                "text": "चंद्रशेखर गौड़",
+                "type": "PER"
+            },
+            {
+                "text": "सदन",
+                "type": "ORG"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "मध्य प्रदेश",
+                "type": "LOC"
+            },
+            {
+                "text": "चंद्रशेखर गौड़",
+                "type": "PER"
+            },
+            {
+                "text": "भोजन",
+                "type": "ORG"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "सदन",
+                "type": "ORG"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "भोजन",
+                "type": "ORG"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"मध्य प्रदेश\", \"type\": \"LOC\"}, {\"text\": \"चंद्रशेखर गौड़\", \"type\": \"PER\"}, {\"text\": \"भोजन\", \"type\": \"ORG\"}]}"
+    },
+    {
+        "id": 313,
+        "sentence": "राजग के तीनों दल - भाजपा , जद ( यू ) और लोजपा चुनाव में उतरी हैं ।",
+        "gold_entities": [
+            {
+                "text": "राजग",
+                "type": "ORG"
+            },
+            {
+                "text": "भाजपा",
+                "type": "ORG"
+            },
+            {
+                "text": "जद ( यू )",
+                "type": "ORG"
+            },
+            {
+                "text": "लोजपा",
+                "type": "ORG"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "राजग",
+                "type": "ORG"
+            },
+            {
+                "text": "भाजपा",
+                "type": "ORG"
+            },
+            {
+                "text": "यू",
+                "type": "ORG"
+            },
+            {
+                "text": "लोजपा",
+                "type": "ORG"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "जद ( यू )",
+                "type": "ORG"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "यू",
+                "type": "ORG"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"राजग\", \"type\": \"ORG\"}, {\"text\": \"भाजपा\", \"type\": \"ORG\"}, {\"text\": \"यू\", \"type\": \"ORG\"}, {\"text\": \"लोजपा\", \"type\": \"ORG\"}]}"
+    },
+    {
+        "id": 603,
+        "sentence": "अमेरिकन एकेडमी ऑफ पीडियाट्रिक्स के अनुसार बच्चों के लिए टीवी देखने का समय उम्र के अनुसार बदलता है ।",
+        "gold_entities": [
+            {
+                "text": "अमेरिकन एकेडमी ऑफ पीडियाट्रिक्स",
+                "type": "ORG"
+            }
+        ],
+        "predicted_entities": [],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "अमेरिकन एकेडमी ऑफ पीडियाट्रिक्स",
+                "type": "ORG"
+            }
+        ],
+        "extra_entities": [],
+        "raw_prediction": "{\"entities\": []}"
+    },
+    {
+        "id": 346,
+        "sentence": "जब ईयू के एक सांसद ने पूछा कि प्रशासन फर्जी खबरों से कैसे निपट रहा है तो पुलिस महानिरीक्षक एस पी पाणि ने कहा कि",
+        "gold_entities": [
+            {
+                "text": "ईयू",
+                "type": "ORG"
+            },
+            {
+                "text": "एस पी पाणि",
+                "type": "PER"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "ईयू",
+                "type": "PER"
+            },
+            {
+                "text": "एस पी पाणि",
+                "type": "PER"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "ईयू",
+                "type": "ORG"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "ईयू",
+                "type": "PER"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"ईयू\", \"type\": \"PER\"}, {\"text\": \"एस पी पाणि\", \"type\": \"PER\"}]}"
+    },
+    {
+        "id": 640,
+        "sentence": "नए वैश्विक उत्सर्जन मानकों के चलते , समुद्री शिपिंग उद्योग तेजी से तरल प्राकृतिक गैस को देख रहा है क्योंकि उच्च - सल्फर बंकर ईंधन के विकल्प के रूप में , शिपिंग और ऊर्जा अधिकारियों ने इस सप्ताह एक वैश्विक गैस शिखर सम्मेलन में कहा ।",
+        "gold_entities": [],
+        "predicted_entities": [
+            {
+                "text": "समुद्री शिपिंग उद्योग",
+                "type": "ORG"
+            },
+            {
+                "text": "उच्च - सल्फर बंकर ईंधन",
+                "type": "ORG"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [],
+        "extra_entities": [
+            {
+                "text": "समुद्री शिपिंग उद्योग",
+                "type": "ORG"
+            },
+            {
+                "text": "उच्च - सल्फर बंकर ईंधन",
+                "type": "ORG"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"समुद्री शिपिंग उद्योग\", \"type\": \"ORG\"}, {\"text\": \"उच्च - सल्फर बंकर ईंधन\", \"type\": \"ORG\"}]}"
+    },
+    {
+        "id": 809,
+        "sentence": "इसके बाद पावरप्ले के अंदर ही मेहमान टीम ने लिटन दास का विकेट भी गंवा दिया .",
+        "gold_entities": [
+            {
+                "text": "लिटन दास",
+                "type": "PER"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "पावरप्ले",
+                "type": "ORG"
+            },
+            {
+                "text": "मेहमान",
+                "type": "ORG"
+            },
+            {
+                "text": "गंवा",
+                "type": "PER"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "लिटन दास",
+                "type": "PER"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "पावरप्ले",
+                "type": "ORG"
+            },
+            {
+                "text": "मेहमान",
+                "type": "ORG"
+            },
+            {
+                "text": "गंवा",
+                "type": "PER"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"पावरप्ले\", \"type\": \"ORG\"}, {\"text\": \"मेहमान\", \"type\": \"ORG\"}, {\"text\": \"गंवा\", \"type\": \"PER\"}]}"
+    },
+    {
+        "id": 439,
+        "sentence": "इस आम चुनाव में भाजपा नेता सतीश कुमार गौतम को सबसे अधिक 6 लाख 56 हजार 215 वोट प्राप्त हुए .",
+        "gold_entities": [
+            {
+                "text": "भाजपा",
+                "type": "ORG"
+            },
+            {
+                "text": "सतीश कुमार गौतम",
+                "type": "PER"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "भाजपा",
+                "type": "ORG"
+            },
+            {
+                "text": "सतीश कुमार",
+                "type": "PER"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "सतीश कुमार गौतम",
+                "type": "PER"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "सतीश कुमार",
+                "type": "PER"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"भाजपा\", \"type\": \"ORG\"}, {\"text\": \"सतीश कुमार\", \"type\": \"PER\"}]}"
+    },
+    {
+        "id": 10,
+        "sentence": "चार राज्यों ( पुड्डुचेरी , तमिलनाडु , गुजरात और आंध्र प्रदेश ) तथा नौ जिलों ( पुड्डुचेरी , श्रीकाकुलम , चंडीगढ़ , हिसार , कराईकल , लातूर , नेल्लोर , दक्षिण गोवा , वड़ोदरा ) को राष्ट्रीय स्वच्छ विद्यालय पुरस्कार से अधिक संख्या में पुरस्कृत स्कूलों के लिए मान्यता प्रमाण पत्र दिए जाएंगे ।",
+        "gold_entities": [
+            {
+                "text": "पुड्डुचेरी",
+                "type": "LOC"
+            },
+            {
+                "text": "तमिलनाडु",
+                "type": "LOC"
+            },
+            {
+                "text": "गुजरात",
+                "type": "LOC"
+            },
+            {
+                "text": "आंध्र प्रदेश",
+                "type": "LOC"
+            },
+            {
+                "text": "पुड्डुचेरी",
+                "type": "LOC"
+            },
+            {
+                "text": "श्रीकाकुलम",
+                "type": "LOC"
+            },
+            {
+                "text": "चंडीगढ़",
+                "type": "LOC"
+            },
+            {
+                "text": "हिसार",
+                "type": "LOC"
+            },
+            {
+                "text": "कराईकल",
+                "type": "LOC"
+            },
+            {
+                "text": "लातूर",
+                "type": "LOC"
+            },
+            {
+                "text": "नेल्लोर",
+                "type": "LOC"
+            },
+            {
+                "text": "दक्षिण गोवा",
+                "type": "LOC"
+            },
+            {
+                "text": "वड़ोदरा",
+                "type": "LOC"
+            },
+            {
+                "text": "राष्ट्रीय स्वच्छ विद्यालय",
+                "type": "ORG"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "पुड्डुचेरी",
+                "type": "LOC"
+            },
+            {
+                "text": "तमिलनाडु",
+                "type": "LOC"
+            },
+            {
+                "text": "गुजरात",
+                "type": "LOC"
+            },
+            {
+                "text": "आंध्र प्रदेश",
+                "type": "LOC"
+            },
+            {
+                "text": "श्रीकाकुलम",
+                "type": "LOC"
+            },
+            {
+                "text": "चंडीगढ़",
+                "type": "LOC"
+            },
+            {
+                "text": "हिसार",
+                "type": "LOC"
+            },
+            {
+                "text": "कराईकल",
+                "type": "LOC"
+            },
+            {
+                "text": "लातूर",
+                "type": "LOC"
+            },
+            {
+                "text": "नेल्लोर",
+                "type": "LOC"
+            },
+            {
+                "text": "दक्षिण गोवा",
+                "type": "LOC"
+            },
+            {
+                "text": "वड़ोदरा",
+                "type": "LOC"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "पुड्डुचेरी",
+                "type": "LOC"
+            },
+            {
+                "text": "राष्ट्रीय स्वच्छ विद्यालय",
+                "type": "ORG"
+            }
+        ],
+        "extra_entities": [],
+        "raw_prediction": "{\"entities\": [{\"text\": \"पुड्डुचेरी\", \"type\": \"LOC\"}, {\"text\": \"तमिलनाडु\", \"type\": \"LOC\"}, {\"text\": \"गुजरात\", \"type\": \"LOC\"}, {\"text\": \"आंध्र प्रदेश\", \"type\": \"LOC\"}, {\"text\": \"श्रीकाकुलम\", \"type\": \"LOC\"}, {\"text\": \"चंडीगढ़\", \"type\": \"LOC\"}, {\"text\": \"हिसार\", \"type\": \"LOC\"}, {\"text\": \"कराईकल\", \"type\": \"LOC\"}, {\"text\": \"लातूर\", \"type\": \"LOC\"}, {\"text\": \"नेल्लोर\", \"type\": \"LOC\"}, {\"text\": \"दक्षिण गोवा\", \"type\": \"LOC\"}, {\"text\": \"वड़ोदरा\", \"type\": \"LOC\"}]}"
+    },
+    {
+        "id": 254,
+        "sentence": "कोंगारी राष्ट्रीय उद्यान पौधों और जानवरों के लिए अभयारण्य , वैज्ञानिकों के लिए अनुसंधान की साइट और चलने और आराम करने के लिए जंगल का शांत वातावरण प्रदान करता है ।",
+        "gold_entities": [
+            {
+                "text": "कोंगारी राष्ट्रीय उद्यान",
+                "type": "LOC"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "कोंगारी",
+                "type": "LOC"
+            },
+            {
+                "text": "जंगल",
+                "type": "LOC"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "कोंगारी राष्ट्रीय उद्यान",
+                "type": "LOC"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "कोंगारी",
+                "type": "LOC"
+            },
+            {
+                "text": "जंगल",
+                "type": "LOC"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"कोंगारी\", \"type\": \"LOC\"}, {\"text\": \"जंगल\", \"type\": \"LOC\"}]}"
+    },
+    {
+        "id": 512,
+        "sentence": "इस ट्रायल में शामिल रहे एक वरिष्ठ वैज्ञानिक डॉक्टर आरएस शर्मा का कहना है कि यह इंजेक्शन पूरी तरह तैयार है , केवल ड्रग कंट्रोलर से इसकी अनुमति लिया जाना बाक़ी है .",
+        "gold_entities": [
+            {
+                "text": "आरएस शर्मा",
+                "type": "PER"
+            },
+            {
+                "text": "ड्रग कंट्रोलर",
+                "type": "ORG"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "आरएस शर्मा",
+                "type": "PER"
+            },
+            {
+                "text": "ड्रग",
+                "type": "ORG"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "ड्रग कंट्रोलर",
+                "type": "ORG"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "ड्रग",
+                "type": "ORG"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"आरएस शर्मा\", \"type\": \"PER\"}, {\"text\": \"ड्रग\", \"type\": \"ORG\"}]}"
+    },
+    {
+        "id": 249,
+        "sentence": "राष्ट्रपति श्री प्रणब मुखर्जी ने राष्ट्रपति भवन में आयोजित रक्षा अलंकरण समारोह में आज ( 2 मई 2014 ) शौर्य पुरस्कार और विशिष्ट सेवा अलंकरण प्रदान किए ।",
+        "gold_entities": [
+            {
+                "text": "प्रणब मुखर्जी",
+                "type": "PER"
+            },
+            {
+                "text": "राष्ट्रपति भवन",
+                "type": "LOC"
+            }
+        ],
+        "predicted_entities": [
+            {
+                "text": "श्री प्रणब मुखर्जी",
+                "type": "PER"
+            },
+            {
+                "text": "भवन",
+                "type": "LOC"
+            }
+        ],
+        "valid_json": true,
+        "missing_entities": [
+            {
+                "text": "प्रणब मुखर्जी",
+                "type": "PER"
+            },
+            {
+                "text": "राष्ट्रपति भवन",
+                "type": "LOC"
+            }
+        ],
+        "extra_entities": [
+            {
+                "text": "श्री प्रणब मुखर्जी",
+                "type": "PER"
+            },
+            {
+                "text": "भवन",
+                "type": "LOC"
+            }
+        ],
+        "raw_prediction": "{\"entities\": [{\"text\": \"श्री प्रणब मुखर्जी\", \"type\": \"PER\"}, {\"text\": \"भवन\", \"type\": \"LOC\"}]}"
+    }
+]

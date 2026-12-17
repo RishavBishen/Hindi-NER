@@ -1,0 +1,4 @@
+{
+  "model": "https://huggingface.co/RishavBishen/hindi-ner-qwen-lora",
+  "dataset": "https://huggingface.co/datasets/RishavBishen/hindi-ner-naamapadam-cleaned"
+}

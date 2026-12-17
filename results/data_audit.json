@@ -1,0 +1,65 @@
+{
+  "source": "Recorded Colab notebook (reproducible using src/prepare_data.py on the original archive)",
+  "rows": {
+    "train": 985787,
+    "validation": 13460,
+    "test": 867
+  },
+  "unique_sentences": {
+    "train": 963172,
+    "validation": 13455,
+    "test": 864
+  },
+  "duplicate_rows": {
+    "train": 22615,
+    "validation": 5,
+    "test": 3
+  },
+  "cross_split_unique_overlaps": {
+    "train_vs_validation": 559,
+    "train_vs_test": 16,
+    "validation_vs_test": 357
+  },
+  "train_quality": {
+    "empty_rows": 0,
+    "length_mismatches": 0,
+    "invalid_labels": 0,
+    "invalid_bio_rows": 3825,
+    "no_entity_rows": 94350
+  },
+  "tag_distribution": {
+    "B-LOC": 731183,
+    "B-ORG": 686388,
+    "B-PER": 767003,
+    "I-LOC": 207240,
+    "I-ORG": 825713,
+    "I-PER": 712403,
+    "O": 18099478
+  },
+  "cleaning_counts": {
+    "train": {
+      "Test overlap": 20,
+      "Validation overlap": 670,
+      "Invalid BIO": 3822,
+      "Duplicates": 22391,
+      "Accepted rows": 958884
+    },
+    "validation": {
+      "Test overlap": 357,
+      "Duplicates": 5,
+      "Accepted rows": 13098
+    }
+  },
+  "post_cleaning_overlaps": {
+    "train_vs_validation": 0,
+    "train_vs_test": 0,
+    "validation_vs_test": 0
+  },
+  "training_examples": 5000,
+  "training_no_entities": 466,
+  "ablation_examples": 2500,
+  "validation_examples": 500,
+  "seed": 42,
+  "test_bio_normalized_rows": 7,
+  "test_rows_removed": 0
+}

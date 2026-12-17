@@ -1,0 +1,207 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct + LoRA (5000 rows)",
+  "source": "error_review_30.json",
+  "test_rows": 867,
+  "incorrect_prediction_rows": 649,
+  "sample_size": 30,
+  "sample_seed": 42,
+  "review_method": "AI-assisted individual review of 30 randomly selected incorrect prediction rows. One dominant category per row; secondary issues are documented separately. Categories are judgment-based and should be verified by the candidate.",
+  "category_counts": {
+    "Spurious entity": 6,
+    "Invalid JSON": 2,
+    "Entity boundary": 14,
+    "Wrong entity type": 2,
+    "Missed entity": 4,
+    "Repeated-mention undercount": 2
+  },
+  "proposed_fixes": {
+    "Entity boundary": "Audit noisy BIO spans, especially multiword names, titles and abbreviations; train on consistent full-span examples and validate exact boundaries.",
+    "Spurious entity": "Add carefully checked O-tag, no-entity and hard-negative examples containing generic professions, nouns, technical terms and titles.",
+    "Missed entity": "Improve coverage of rare names, transliterated organisation names and sentences containing several entities; increase clean, diverse training data.",
+    "Wrong entity type": "Add context-rich contrasting PER/ORG/LOC examples, especially organisation abbreviations and institution names.",
+    "Repeated-mention undercount": "Add examples with repeated mentions and specify that each occurrence must be emitted, including identical text/type pairs.",
+    "Invalid JSON": "Test a larger generation limit or schema-constrained decoding on validation data, and include long entity-list examples. Keep the reported test predictions unchanged."
+  },
+  "annotations": [
+    {
+      "id": 182,
+      "primary_category": "Spurious entity",
+      "observation": "Predicted क्रिप्टन as PER although the reference has no entity. The context does not support a person label.",
+      "secondary_observation": "Context is malformed; whether the term is a proper name is uncertain."
+    },
+    {
+      "id": 41,
+      "primary_category": "Invalid JSON",
+      "observation": "The raw response ends inside the entity list after एसएसएस स्प्रिंग्स. The strict parser therefore counts it as an empty prediction.",
+      "secondary_observation": "Output appears truncated; the 256-token generation limit is a plausible cause, not a verified diagnosis."
+    },
+    {
+      "id": 435,
+      "primary_category": "Spurious entity",
+      "observation": "Predicted द क्वीन ऑफ झांसी as ORG, although this is part of a film title and the reference contains no target entity.",
+      "secondary_observation": "Include titles as hard negative examples."
+    },
+    {
+      "id": 385,
+      "primary_category": "Spurious entity",
+      "observation": "ऑस्ट्रेलिया is correctly identified as LOC, but the generic phrase भारतीय गेंदबाज is incorrectly tagged ORG.",
+      "secondary_observation": ""
+    },
+    {
+      "id": 353,
+      "primary_category": "Spurious entity",
+      "observation": "The generic noun उड़ान is tagged ORG even though there are no reference entities.",
+      "secondary_observation": ""
+    },
+    {
+      "id": 226,
+      "primary_category": "Invalid JSON",
+      "observation": "The response is an unfinished JSON list of cricket players. The parser rejects it and all 19 reference occurrences are missed.",
+      "secondary_observation": "Long entity lists may exceed the decoding limit; several visible partial predictions also have boundary or coverage problems."
+    },
+    {
+      "id": 163,
+      "primary_category": "Entity boundary",
+      "observation": "राजग के सुदय यादव is merged into one PER; जनता दल - यूनाइटेड is split and अभिराम शर्मा is shortened to शर्मा.",
+      "secondary_observation": "जहानाबाद विधानसभा is additionally assigned ORG instead of the reference जहानाबाद (LOC)."
+    },
+    {
+      "id": 754,
+      "primary_category": "Entity boundary",
+      "observation": "The reference आलोक कुमार सिंह is reduced to कुमार सिंह.",
+      "secondary_observation": "सहरसा and नवहट्टा are missed; अस्पताल is spurious; खगड़िया is a plausible location absent from the reference."
+    },
+    {
+      "id": 139,
+      "primary_category": "Entity boundary",
+      "observation": "अलीगढ़ मुस्लिम यूनिवर्सिटी (ORG) is split into अलीगढ़ (LOC) and यूनिवर्सिटी (ORG).",
+      "secondary_observation": "The geographic component is incorrectly treated as a standalone location in this organisation name."
+    },
+    {
+      "id": 810,
+      "primary_category": "Wrong entity type",
+      "observation": "The exact span नगर निगम is predicted as PER rather than the reference ORG.",
+      "secondary_observation": ""
+    },
+    {
+      "id": 608,
+      "primary_category": "Missed entity",
+      "observation": "अमिताभ बच्चन is missed while कपिल शर्मा is correctly extracted.",
+      "secondary_observation": "कॉमेडी शो is an unrelated spurious PER."
+    },
+    {
+      "id": 53,
+      "primary_category": "Entity boundary",
+      "observation": "उत्तर प्रदेश is shortened to प्रदेश; प्रियंका वाड्रा गांधी is predicted as पार्टी प्रभारी प्रियंका वाड्रा.",
+      "secondary_observation": ""
+    },
+    {
+      "id": 50,
+      "primary_category": "Spurious entity",
+      "observation": "ब्रह्मा and कुरुक्षेत्र are correctly identified, but ब्रह्माण्ड is additionally labelled LOC.",
+      "secondary_observation": ""
+    },
+    {
+      "id": 149,
+      "primary_category": "Repeated-mention undercount",
+      "observation": "भाजपा appears twice in the reference but is emitted only once. विधान परिषद also has two reference occurrences.",
+      "secondary_observation": "कांग्रेस विधान परिषद is merged into one ORG instead of preserving the separate reference spans."
+    },
+    {
+      "id": 344,
+      "primary_category": "Entity boundary",
+      "observation": "The reference अलेप्पो के नदी (LOC) is shortened to अलेप्पो and classified as ORG.",
+      "secondary_observation": "बीओडी and अमोनिया are spurious ORG predictions. The reference span occurs in an awkwardly translated sentence."
+    },
+    {
+      "id": 372,
+      "primary_category": "Entity boundary",
+      "observation": "जेट एयरवेज (ORG) is shortened to एयरवेज (ORG).",
+      "secondary_observation": ""
+    },
+    {
+      "id": 703,
+      "primary_category": "Entity boundary",
+      "observation": "आले सऊद is changed to सऊद परिवार, which is assigned LOC instead of the reference PER.",
+      "secondary_observation": "The other family name आले ख़लीफ़ा is correct."
+    },
+    {
+      "id": 828,
+      "primary_category": "Entity boundary",
+      "observation": "मां लक्ष्मी (PER) is shortened to लक्ष्मी.",
+      "secondary_observation": "शुक्रवार is additionally and incorrectly classified as ORG."
+    },
+    {
+      "id": 47,
+      "primary_category": "Entity boundary",
+      "observation": "Separate place references are merged into जम्मू - अखनूर रोड; शाहपुरकंडी and सुंदरबनी are expanded.",
+      "secondary_observation": "मोदी is missed. Some expanded infrastructure/institution names may reflect annotation-convention differences, e.g. सुंदरबनी कॉलेज."
+    },
+    {
+      "id": 774,
+      "primary_category": "Missed entity",
+      "observation": "सदन (ORG) is missed while मध्य प्रदेश and चंद्रशेखर गौड़ are correctly identified.",
+      "secondary_observation": "भोजन is a spurious ORG. नीमच is a plausible location absent from both the reference and prediction."
+    },
+    {
+      "id": 313,
+      "primary_category": "Entity boundary",
+      "observation": "The organisation abbreviation जद ( यू ) is reduced to यू.",
+      "secondary_observation": "The other three political party entities are correct."
+    },
+    {
+      "id": 603,
+      "primary_category": "Missed entity",
+      "observation": "The model returns an empty list despite the complete reference organisation अमेरिकन एकेडमी ऑफ पीडियाट्रिक्स.",
+      "secondary_observation": ""
+    },
+    {
+      "id": 346,
+      "primary_category": "Wrong entity type",
+      "observation": "ईयू is predicted with the correct span but labelled PER instead of ORG.",
+      "secondary_observation": "एस पी पाणि is correct."
+    },
+    {
+      "id": 640,
+      "primary_category": "Spurious entity",
+      "observation": "समुद्री शिपिंग उद्योग and उच्च - सल्फर बंकर ईंधन are generic phrases predicted as ORG; the reference has no entities.",
+      "secondary_observation": ""
+    },
+    {
+      "id": 809,
+      "primary_category": "Missed entity",
+      "observation": "लिटन दास (PER) is not extracted.",
+      "secondary_observation": "पावरप्ले, मेहमान and गंवा are spurious predictions."
+    },
+    {
+      "id": 439,
+      "primary_category": "Entity boundary",
+      "observation": "सतीश कुमार गौतम (PER) is shortened to सतीश कुमार.",
+      "secondary_observation": "भाजपा is correctly extracted."
+    },
+    {
+      "id": 10,
+      "primary_category": "Repeated-mention undercount",
+      "observation": "पुड्डुचेरी has two reference occurrences but is generated only once.",
+      "secondary_observation": "राष्ट्रीय स्वच्छ विद्यालय is also missed; its ORG annotation inside an award title may merit human review."
+    },
+    {
+      "id": 254,
+      "primary_category": "Entity boundary",
+      "observation": "कोंगारी राष्ट्रीय उद्यान (LOC) is shortened to कोंगारी.",
+      "secondary_observation": "जंगल is a spurious LOC."
+    },
+    {
+      "id": 512,
+      "primary_category": "Entity boundary",
+      "observation": "ड्रग कंट्रोलर (ORG) is reduced to ड्रग.",
+      "secondary_observation": "आरएस शर्मा is correct."
+    },
+    {
+      "id": 249,
+      "primary_category": "Entity boundary",
+      "observation": "प्रणब मुखर्जी is expanded to श्री प्रणब मुखर्जी, and राष्ट्रपति भवन is shortened to भवन.",
+      "secondary_observation": "The honorific exclusion is part of the dataset's reference convention."
+    }
+  ]
+}
