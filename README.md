@@ -255,4 +255,4 @@ predictions.jsonl One prediction object per original test row (867 rows)
 - [Hugging Face Hub upload guide](https://huggingface.co/docs/huggingface_hub/guides/upload) and [dataset configuration](https://huggingface.co/docs/hub/datasets-manual-configuration)
 - Google Colab free GPU runtime, PyTorch, Hugging Face Transformers, Datasets, PEFT, Accelerate and NumPy.
 
-OpenAI ChatGPT was used for step-by-step coding assistance, debugging, review of the selected errors and preparation of the repository/documentation. Model outputs, timing and metrics come from the candidate's actual Colab experiments. The candidate should verify and be prepared to explain the implementation and observations independently.
+I used ChatGPT for coding assistance, debugging, error analysis, and documentation. All reported predictions, evaluation metrics, and execution times are based on actual experiments performed in Google Colab.
