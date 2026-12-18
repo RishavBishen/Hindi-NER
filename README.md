@@ -1,6 +1,6 @@
 # Hindi Named Entity Recognition with Qwen2.5 and LoRA
 
-**Rishav Bishen — AI Research Intern take-home assessment**
+**Rishav Bishen**
 
 - [GitHub profile](https://github.com/RishavBishen)
 - [Fine-tuned model on Hugging Face](https://huggingface.co/RishavBishen/hindi-ner-qwen-lora)
