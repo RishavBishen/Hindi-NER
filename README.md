@@ -5,7 +5,6 @@
 - [GitHub profile](https://github.com/RishavBishen)
 - [Fine-tuned model on Hugging Face](https://huggingface.co/RishavBishen/hindi-ner-qwen-lora)
 - [Processed training dataset on Hugging Face](https://huggingface.co/datasets/RishavBishen/hindi-ner-naamapadam-cleaned)
-- [Resume](https://drive.google.com/file/d/16w5aVwgfeKz445zgc9OFbmRLpY0sUzz7/view?usp=sharing)
 
 ## Overview
 
